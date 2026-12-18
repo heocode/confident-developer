@@ -1,3 +1,38 @@
+## COMP229 — Assignment 1
+
+This project is a personal portfolio website developed
+using React, TypeScript, Vite, and React Router.
+
+### Live Website
+
+https://confidentdeveloper.space
+
+### Running Locally
+
+Requirements:
+
+- Node.js 22
+- npm
+
+Run the following commands:
+
+    npm ci
+    npm run dev
+
+Open http://localhost:5173 in your browser.
+
+The development server connects to the deployed backend
+on Render by default. No local backend, database setup,
+or environment configuration is required to browse
+the portfolio content.
+
+An internet connection is required. The backend may
+take additional time to respond after inactivity.
+
+Contact and reference submissions should be tested on
+the live website because they require production
+security verification.
+
 # Confident Developer Frontend
 
 The React frontend for the Confident Developer portfolio, built with React 19, TypeScript, Vite, and React Router.
@@ -8,16 +43,16 @@ Portfolio content is owned by a separate Node.js backend and is consumed only th
 
 Home is feature-complete for the approved scope. Its remaining work is limited to visual polish and bug fixes unless a new product requirement is agreed.
 
-| Route | Surface | Status |
-| --- | --- | --- |
-| `/` | Home | Implemented |
-| `/projects` | Projects archive | Implemented |
-| `/projects/:slug` | Project detail | Implemented |
-| `/services` | Services index | Desktop UI implemented |
-| `/services/:slug` | Service detail | Desktop UI implemented with preview media |
-| `/about` | About me | Implemented |
-| `/references` | References | Implemented |
-| `/contact` | Contact Me | Implemented |
+| Route             | Surface          | Status                                    |
+| ----------------- | ---------------- | ----------------------------------------- |
+| `/`               | Home             | Implemented                               |
+| `/projects`       | Projects archive | Implemented                               |
+| `/projects/:slug` | Project detail   | Implemented                               |
+| `/services`       | Services index   | Desktop UI implemented                    |
+| `/services/:slug` | Service detail   | Desktop UI implemented with preview media |
+| `/about`          | About me         | Implemented                               |
+| `/references`     | References       | Implemented                               |
+| `/contact`        | Contact Me       | Implemented                               |
 
 The Home route composes the Hero, Projects, Services, Profile, References, and Contact sections. The sections remain in normal document flow and use scroll-progress transitions. The final Contact section includes the footer and opens the functional contact drawer.
 
